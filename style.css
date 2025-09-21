@@ -1,0 +1,101 @@
+/* Reset a bit */
+body, h1, h2, p, ul {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background: #333;
+  color: #fff;
+  padding: 1rem;
+  text-align: center;
+}
+
+/* Layout */
+.container {
+  display: flex;
+  max-width: 1000px;
+  margin: 1rem auto;
+  gap: 1rem;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 1rem;
+}
+
+.sidebar h2 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.films-list {
+  list-style: none;
+}
+
+.film-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.4rem;
+  cursor: pointer;
+  border-bottom: 1px solid #eee;
+}
+
+.film-item:hover {
+  background: #f1f1f1;
+}
+
+.film-item.selected {
+  background: #e0f7fa;
+}
+
+.film-item.sold-out span {
+  text-decoration: line-through;
+  color: #888;
+}
+
+/* Details */
+.details {
+  flex: 1;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 1rem;
+}
+
+.poster {
+  max-width: 200px;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+.details h2 {
+  margin: 0.5rem 0;
+}
+
+.description {
+  margin-top: 0.5rem;
+}
+
+/* Buttons */
+button {
+  padding: 0.4rem 0.8rem;
+  border: none;
+  border-radius: 4px;
+  background: #007bff;
+  color: #fff;
+  cursor: point
+}
